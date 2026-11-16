@@ -11,7 +11,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; accepted with the Go verdict of the review record (autonomous, not independent) | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version; accepted with the Go verdict of the review record (autonomous, not independent) | [5bb7235] |
 
 ---
 
@@ -78,3 +78,4 @@ A merged pull request that holds: the updated Business Case, Project Plan, Trace
 [BC-001]: ../business-case.md
 [PP-001]: ../project-plan.md
 [MIL-004]: ./mil-004-type-checking.md
+[5bb7235]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/074-Lego_Analysis_for_Course/commit/5bb72352c69e8db21cc93a0a5ae994805be750b4

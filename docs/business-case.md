@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [1ee907b] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 7, success criterion 7, a scope item, an out-of-scope item, a risk, an assumption and constraints for the baseline milestone MIL-005; set the domain to education; corrected the repository name in the commit link; reviewed in autonomous mode, not independent<br>Reviewed in RC-014: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 7, success criterion 7, a scope item, an out-of-scope item, a risk, an assumption and constraints for the baseline milestone MIL-005; set the domain to education; corrected the repository name in the commit link; reviewed in autonomous mode, not independent<br>Reviewed in RC-014: Go | [5bb7235] |
 
 ---
 
@@ -139,3 +139,4 @@ Proceed — the scope is small, the data is available and the result serves all 
 [1ee907b]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/074-lego-analysis-for-course/commit/1ee907ba62907d8d6db910d9c4ecdc94ee8ad9d0
 [PP-001]: ./project-plan.md
 [MIL-005]: ./milestones/mil-005-framework-baseline.md
+[5bb7235]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/074-Lego_Analysis_for_Course/commit/5bb72352c69e8db21cc93a0a5ae994805be750b4

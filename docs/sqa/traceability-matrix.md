@@ -10,7 +10,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [1ee907b] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Rewritten for the baseline milestone MIL-005: merged the two Purpose sections, added the domain education of the changed documents, the milestone MIL-005 and the review records RC-014 to RC-017, and linked the review records of every document; corrected the repository name in the commit link; reviewed in autonomous mode, not independent | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Rewritten for the baseline milestone MIL-005: merged the two Purpose sections, added the domain education of the changed documents, the milestone MIL-005 and the review records RC-014 to RC-017, and linked the review records of every document; corrected the repository name in the commit link; reviewed in autonomous mode, not independent | [5bb7235] |
 
 ---
 
@@ -87,3 +87,4 @@ Tracks backward and forward links between artifact instances so that the Busines
 [RC-015]: ./reviews/rc-015-project-plan-baseline.md
 [RC-016]: ./reviews/rc-016-milestone-005.md
 [RC-017]: ./reviews/rc-017-wiki-baseline.md
+[5bb7235]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/074-Lego_Analysis_for_Course/commit/5bb72352c69e8db21cc93a0a5ae994805be750b4

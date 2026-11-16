@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial version | [1ee907b] |
 | 2026-11-12 | Deprecated | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added gateway MIL-004 (type checking, packaging fixes, notebook answers) at S01's request | [6bcfb5d] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-005 with its schedule row, scope coverage, dependency, risk and Gantt entries; corrected the Purpose (four gateways, not three) and the Open Issue about the traceability matrix; recorded the move of the end date, the domain, the prompt log, the missing workflow file and the earlier repository spelling in the Planning Assumptions and Open Issues; set the domain to education; corrected the repository name in the commit links; reviewed in autonomous mode, not independent<br>Reviewed in RC-015: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-005 with its schedule row, scope coverage, dependency, risk and Gantt entries; corrected the Purpose (four gateways, not three) and the Open Issue about the traceability matrix; recorded the move of the end date, the domain, the prompt log, the missing workflow file and the earlier repository spelling in the Planning Assumptions and Open Issues; set the domain to education; corrected the repository name in the commit links; reviewed in autonomous mode, not independent<br>Reviewed in RC-015: Go | [5bb7235] |
 
 ---
 
@@ -110,3 +110,4 @@ A No-Go on a gateway holds the later gateways; S01 decides whether the end date 
 [TM-001]: ./sqa/traceability-matrix.md
 [MIL-005]: ./milestones/mil-005-framework-baseline.md
 [ms-595]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/074-lego-analysis-for-course/milestone/595
+[5bb7235]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/074-Lego_Analysis_for_Course/commit/5bb72352c69e8db21cc93a0a5ae994805be750b4
